@@ -16,27 +16,61 @@
 
 /* TODO: a rule for `body` that sets
  *       font-family, color, and background-color. */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2933;
+  background-color: #f3f5f7;
+}
 
 /* TODO: a rule for `.page` that sets
  *       max-width, and margin (use `0 auto` to centre it). */
+.page {
+  max-width: 800px;
+  margin: 0 auto;
+}
 
 /* TODO: a rule for `header` that sets
  *       display: flex;
  *       justify-content: space-between;
  *       align-items: center;
  *       and one more property of your choosing. */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #d5dbe1;
+}
 
 /* TODO: a rule for `nav a` — a descendant selector, so it only affects links
  *       inside the nav — that sets
  *       color, and text-decoration. */
+nav a {
+  color: #1d4f91;
+  text-decoration: none;
+  margin-left: 16px;
+}
 
 /* TODO: a rule for `.card-list` that sets
  *       display: flex;
  *       gap (any size);
  *       flex-wrap: wrap; */
+.card-list {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
 
 /* TODO: a rule for `.card` that sets
  *       padding, border-radius, and background-color. */
+.card {
+  padding: 16px 20px;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
 
 /* TODO: a rule for `.price` that sets
  *       color, and font-weight. */
+.price {
+  color: #17693a;
+  font-weight: bold;
+}
