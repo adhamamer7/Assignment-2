@@ -19,6 +19,6 @@ export function getStudent() {
     // TODO: replace with your GitHub username. Not your email, not the repo
     // name — the username that appears in your repo's URL:
     // https://github.com/<username>/<repo>
-    githubUsername: "https://github.com/adhamamer7",
+    githubUsername: "adhamamer7",
   };
 }
