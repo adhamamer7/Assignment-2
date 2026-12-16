@@ -1,0 +1,33 @@
+/* Checkpoint B — your styling. Build it to checkpoint-b/spec.md. */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2933;
+  background-color: #f3f5f7;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+#filter-button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  color: #ffffff;
+  background-color: #1d4f91;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#list {
+  list-style: none;
+  padding: 0;
+}
+
+.listing {
+  padding: 12px 16px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  color: #1f2933;
+  background-color: #ffffff;
+}
